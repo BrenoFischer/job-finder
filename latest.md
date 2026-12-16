@@ -1,7 +1,7 @@
-# Job matches - 2026-12-15
+# Job matches - 2026-12-16
 
 **1 new role(s)** since the last run.
 
-## jobicy (1)
+## remoteok (1)
 
-- [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso) — **Supabase** (Anywhere) — _Any_
+- [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958) — **ElevenLabs** (UK Only) — _programming_
