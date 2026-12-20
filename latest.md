@@ -1,8 +1,8 @@
-# Job matches - 2026-12-19
+# Job matches - 2026-12-20
 
 **2 new role(s)** since the last run.
 
-## jobicy (2)
+## arbeitnow (2)
 
-- [Software Engineer II - Poland](https://jobicy.com/jobs/155678-software-engineer-ii-poland) — **Housecall Pro** (Poland) — _Senior_
-- [Software Engineer (Contract)](https://jobicy.com/jobs/169772-software-engineer-contract) — **Civis Analytics** (USA) — _Any_
+- [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615) — **ElevenLabs** (Remote) — _Engineering & Product · Full Time_
+- [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255) — **ElevenLabs** (Remote) — _Engineering & Product · Full Time_
