@@ -1,14 +1,16 @@
-# Job matches - 2026-12-21
+# Job matches - 2026-12-22
 
-**8 new role(s)** since the last run.
+**7 new role(s)** since the last run.
 
-## jobicy (8)
+## jobicy (6)
 
-- [Full-Stack Engineer - Creative Agents](https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2) — **Elevenlabs** (Europe) — _Any_
-- [Software Engineer Supernetwork](https://jobicy.com/jobs/170153-software-engineer-supernetwork) — **Twilio** (Ireland) — _Any_
-- [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2) — **Elevenlabs** (Europe,  USA) — _Any_
-- [Software Engineer (L2) Supernetwork](https://jobicy.com/jobs/170137-software-engineer-l2-supernetwork-2) — **Twilio** (Estonia) — _Any_
-- [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2) — **Elevenlabs** (Europe,  USA) — _Any_
-- [Frontend Software Engineer](https://jobicy.com/jobs/170012-frontend-software-engineer-4) — **Newsweek** (UK) — _Any_
-- [Software Engineer - Wallets](https://jobicy.com/jobs/170281-software-engineer-wallets) — **Rain** (USA) — _Senior_
-- [Forward Deployed Engineer - Software Engineer - USA](https://jobicy.com/jobs/155802-forward-deployed-engineer-software-engineer-usa) — **Elevenlabs** (USA) — _Any_
+- [Software Engineer - Secure Container Images](https://jobicy.com/jobs/150994-software-engineer-secure-container-images) — **Canonical** (Anywhere) — _Senior_
+- [Backend Software Engineer](https://jobicy.com/jobs/150975-backend-software-engineer-2) — **Northflank** (Europe) — _Midweight_
+- [Distributed Systems Testing Software Engineer, Python / Go](https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go) — **Canonical** (Anywhere) — _Any_
+- [Edge Network Software Engineer](https://jobicy.com/jobs/170474-edge-network-software-engineer) — **webAI** (USA) — _Any_
+- [CRDT Software Engineer - Product](https://jobicy.com/jobs/170468-crdt-software-engineer-product) — **webAI** (USA) — _Senior_
+- [Peer to Peer Software Engineer - Product](https://jobicy.com/jobs/170461-peer-to-peer-software-engineer-product) — **webAI** (USA) — _Senior_
+
+## remoteok (1)
+
+- [Full Stack Engineer II - Infrastructure Team (Remote)](https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350) — **CrowdStrike** (US Only) — _programming_
