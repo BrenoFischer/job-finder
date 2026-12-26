@@ -164,11 +164,6 @@
   "title": "Mobile Developer",
   "url": "https://www.arbeitnow.nl/jobs/companies/luscii/remote-mobile-developer-utrecht-286555"
  },
- "377791e0d858b7bb": {
-  "first_seen": "2026-11-10",
-  "title": "Associate Software Engineer",
-  "url": "https://jobicy.com/jobs/160981-associate-software-engineer-2"
- },
  "39a49ddf5f3c3105": {
   "first_seen": "2026-12-05",
   "title": "Software Engineer - Data Infrastructure - OpenSearch/ElasticSearch",
@@ -208,6 +203,11 @@
   "first_seen": "2026-12-22",
   "title": "CRDT Software Engineer - Product",
   "url": "https://jobicy.com/jobs/170468-crdt-software-engineer-product"
+ },
+ "49a8934bf1d4f0c3": {
+  "first_seen": "2026-12-26",
+  "title": "Infrastructure Software Engineer",
+  "url": "https://jobicy.com/jobs/171617-infrastructure-software-engineer-4"
  },
  "4c78a8b5b87a20b5": {
   "first_seen": "2026-11-19",
@@ -299,15 +299,15 @@
   "title": "Software Engineer in Test",
   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373"
  },
+ "6376c48bb175e849": {
+  "first_seen": "2026-12-26",
+  "title": "Fullstack Engineer",
+  "url": "https://jobicy.com/jobs/171500-fullstack-engineer-3"
+ },
  "6a9fbc7047b4cb52": {
   "first_seen": "2026-12-21",
   "title": "Software Engineer - Wallets",
   "url": "https://jobicy.com/jobs/170281-software-engineer-wallets"
- },
- "6b3330d137539304": {
-  "first_seen": "2026-11-10",
-  "title": "Software Engineer, Data Integration",
-  "url": "https://jobicy.com/jobs/152819-software-engineer-data-integration"
  },
  "6b55e633a0790a20": {
   "first_seen": "2026-12-16",
@@ -373,6 +373,11 @@
   "first_seen": "2026-11-11",
   "title": "Software Engineer",
   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-prenosis-1137427"
+ },
+ "853e8003e57d1af3": {
+  "first_seen": "2026-12-26",
+  "title": "Software Developer",
+  "url": "https://jobicy.com/jobs/171678-software-developer-3"
  },
  "87cd85cebf1d247a": {
   "first_seen": "2026-12-05",
@@ -494,10 +499,10 @@
   "title": "Junior Ubuntu Software Engineer",
   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer"
  },
- "a7673f0a0d0bd219": {
-  "first_seen": "2026-11-10",
-  "title": "Full-Stack Engineer - ElevenAPI",
-  "url": "https://jobicy.com/jobs/161065-full-stack-engineer-elevenapi"
+ "a7dc3596c0f5e464": {
+  "first_seen": "2026-12-26",
+  "title": "Full-Stack Engineer",
+  "url": "https://jobicy.com/jobs/171520-full-stack-engineer-14"
  },
  "a896d0998bde2a4e": {
   "first_seen": "2026-12-22",
@@ -523,11 +528,6 @@
   "first_seen": "2026-12-16",
   "title": "Full-Stack Developer",
   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
- },
- "ba1f2bc3d5375a53": {
-  "first_seen": "2026-11-10",
-  "title": "Software Engineer - Console",
-  "url": "https://jobicy.com/jobs/160794-software-engineer-console"
  },
  "bac93603a889e992": {
   "first_seen": "2026-12-02",
@@ -648,6 +648,11 @@
   "first_seen": "2026-12-04",
   "title": "Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer for AI SaaS",
   "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037"
+ },
+ "ea904854faa07336": {
+  "first_seen": "2026-12-26",
+  "title": "Software Engineer Intern",
+  "url": "https://jobicy.com/jobs/171777-software-engineer-intern"
  },
  "ebfce6d208a99c93": {
   "first_seen": "2026-12-20",

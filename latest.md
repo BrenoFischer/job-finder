@@ -1,9 +1,11 @@
-# Job matches - 2026-12-25
+# Job matches - 2026-12-26
 
-**3 new role(s)** since the last run.
+**5 new role(s)** since the last run.
 
-## jobicy (3)
+## jobicy (5)
 
-- [Software Engineer (Remote - Contractor)](https://jobicy.com/jobs/171493-software-engineer-remote-contractor-3) — **Masabi** (Romania) — _Any_
-- [C++/Rust Graphics and Windowing System Software Engineer - Mir](https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2) — **Canonical** (APAC,  EMEA) — _Any_
-- [Software Engineer](https://jobicy.com/jobs/171222-software-engineer-20) — **Modern Treasury** (USA) — _Any_
+- [Full-Stack Engineer](https://jobicy.com/jobs/171520-full-stack-engineer-14) — **saas.group** (Europe) — _Any_
+- [Software Engineer Intern](https://jobicy.com/jobs/171777-software-engineer-intern) — **ShopBack** (USA) — _Entry-Level, Junior_
+- [Software Developer](https://jobicy.com/jobs/171678-software-developer-3) — **Tubi** (USA) — _Any_
+- [Infrastructure Software Engineer](https://jobicy.com/jobs/171617-infrastructure-software-engineer-4) — **Nebius** (USA) — _Any_
+- [Fullstack Engineer](https://jobicy.com/jobs/171500-fullstack-engineer-3) — **Dispatch** (USA) — _Any_
