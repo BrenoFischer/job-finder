@@ -89,6 +89,11 @@
   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
   "url": "https://jobicy.com/jobs/161672-graduate-software-engineer-open-source-and-linux-canonical-ubuntu-2"
  },
+ "2a69eed7a04181e7": {
+  "first_seen": "2026-12-27",
+  "title": "Full Stack Software Engineer",
+  "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+ },
  "2b1dbe316483bee4": {
   "first_seen": "2026-11-18",
   "title": "Software Engineer - Auth",
@@ -144,11 +149,6 @@
   "title": "Software Engineer",
   "url": "https://jobicy.com/jobs/164580-software-engineer-16"
  },
- "329d42a3c645d928": {
-  "first_seen": "2026-11-11",
-  "title": "Software Developer (Backend SaaS)",
-  "url": "https://jobicy.com/jobs/161191-software-developer-backend-saas"
- },
  "33da608f6788e837": {
   "first_seen": "2026-12-16",
   "title": "Software Engineer, Mission Systems",
@@ -163,6 +163,11 @@
   "first_seen": "2026-11-19",
   "title": "Mobile Developer",
   "url": "https://www.arbeitnow.nl/jobs/companies/luscii/remote-mobile-developer-utrecht-286555"
+ },
+ "34c5716405d1d38f": {
+  "first_seen": "2026-12-27",
+  "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+  "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2"
  },
  "39a49ddf5f3c3105": {
   "first_seen": "2026-12-05",
@@ -239,11 +244,6 @@
   "title": "Software Engineer, Ceph & Distributed Storage",
   "url": "https://jobicy.com/jobs/149972-software-engineer-ceph-distributed-storage"
  },
- "53d8597657a51c31": {
-  "first_seen": "2026-11-11",
-  "title": "Full-Stack Engineer (Back-End Leaning)",
-  "url": "https://jobicy.com/jobs/154018-full-stack-engineer-back-end-leaning"
- },
  "547e4e74a05f8f51": {
   "first_seen": "2026-11-16",
   "title": "Software Engineer, AI & Automation",
@@ -299,10 +299,20 @@
   "title": "Software Engineer in Test",
   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373"
  },
+ "6120d40f172f242e": {
+  "first_seen": "2026-12-27",
+  "title": "Full-Stack Engineer",
+  "url": "https://jobicy.com/jobs/172057-full-stack-engineer-15"
+ },
  "6376c48bb175e849": {
   "first_seen": "2026-12-26",
   "title": "Fullstack Engineer",
   "url": "https://jobicy.com/jobs/171500-fullstack-engineer-3"
+ },
+ "66433d47130af368": {
+  "first_seen": "2026-12-27",
+  "title": "Software Engineer - Ubuntu Server Certification",
+  "url": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2"
  },
  "6a9fbc7047b4cb52": {
   "first_seen": "2026-12-21",
@@ -368,11 +378,6 @@
   "first_seen": "2026-11-24",
   "title": "Software Engineer: Core",
   "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-software-engineer-core-180673"
- },
- "838938970a5083dd": {
-  "first_seen": "2026-11-11",
-  "title": "Software Engineer",
-  "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-prenosis-1137427"
  },
  "853e8003e57d1af3": {
   "first_seen": "2026-12-26",
@@ -474,6 +479,11 @@
   "title": "Backend Software Engineer \u2014 Secure Mission Systems",
   "url": "https://jobicy.com/jobs/164109-backend-software-engineer-secure-mission-systems"
  },
+ "9d1f44cdc46b7fea": {
+  "first_seen": "2026-12-27",
+  "title": "Software Engineer - Python - Cloud - graduate level",
+  "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2"
+ },
  "9d3ff51d5e96a111": {
   "first_seen": "2026-12-21",
   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
@@ -503,6 +513,11 @@
   "first_seen": "2026-12-26",
   "title": "Full-Stack Engineer",
   "url": "https://jobicy.com/jobs/171520-full-stack-engineer-14"
+ },
+ "a813757b72931528": {
+  "first_seen": "2026-12-27",
+  "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
+  "url": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2"
  },
  "a896d0998bde2a4e": {
   "first_seen": "2026-12-22",
@@ -589,6 +604,11 @@
   "title": "Software Engineer, Quality & Automation",
   "url": "https://jobicy.com/jobs/166923-software-engineer-quality-automation-2"
  },
+ "d32a1a0b7aefce20": {
+  "first_seen": "2026-12-27",
+  "title": "Software Engineer (Python/Linux/Packaging)",
+  "url": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2"
+ },
  "d37df403dbdaebab": {
   "first_seen": "2026-11-28",
   "title": "Software Engineer",
@@ -653,6 +673,11 @@
   "first_seen": "2026-12-26",
   "title": "Software Engineer Intern",
   "url": "https://jobicy.com/jobs/171777-software-engineer-intern"
+ },
+ "eb2b5b5db0633ea7": {
+  "first_seen": "2026-12-27",
+  "title": "Software Engineer in Network Infrastructure",
+  "url": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3"
  },
  "ebfce6d208a99c93": {
   "first_seen": "2026-12-20",
