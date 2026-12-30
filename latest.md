@@ -1,17 +1,12 @@
-# Job matches - 2026-12-29
+# Job matches - 2026-12-30
 
-**8 new role(s)** since the last run.
+**6 new role(s)** since the last run.
 
-## arbeitnow (3)
+## jobicy (6)
 
-- [Full-Stack Engineer - ElevenCreative Enterprise](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494) — **ElevenLabs** (Remote) — _Engineering & Product · Full Time_
-- [Full-Stack Engineer - Ads Engine](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944) — **ElevenLabs** (Remote) — _Engineering & Product · Full Time_
-- [Full-Stack Engineer - Creative Agents](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813) — **ElevenLabs** (Remote) — _Engineering & Product · Full Time_
-
-## jobicy (5)
-
-- [Software Engineer II, Backend](https://jobicy.com/jobs/173050-software-engineer-ii-backend) — **Affirm** (UK) — _Senior_
-- [Full Stack Engineer](https://jobicy.com/jobs/172961-full-stack-engineer-3) — **Oddball** (USA) — _Any_
-- [Front End Accessibility Engineer](https://jobicy.com/jobs/172958-front-end-accessibility-engineer) — **Oddball** (USA) — _Senior_
-- [Forward Deployed Software Engineer](https://jobicy.com/jobs/172517-forward-deployed-software-engineer) — **webAI** (USA) — _Any_
-- [Software Engineer](https://jobicy.com/jobs/172504-software-engineer-23) — **Quest Analytics** (USA) — _Director_
+- [Software Engineer II, Risk Engineering](https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering) — **Flex** (Anywhere) — _Senior_
+- [Fullstack Python Developer - freelance](https://jobicy.com/jobs/173201-fullstack-python-developer-freelance) — **Lingaro** (Poland) — _Senior_
+- [Software Engineer II, Full stack (Open Banking)](https://jobicy.com/jobs/173141-software-engineer-ii-full-stack-open-banking) — **Affirm** (UK) — _Senior_
+- [Software Engineer, Modeling and Simulation](https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation) — **Kairos Power** (USA) — _Senior_
+- [Frontend Engineer, Ads](https://jobicy.com/jobs/173277-frontend-engineer-ads-2) — **Reddit** (USA) — _Any_
+- [Full Stack Software Engineer](https://jobicy.com/jobs/173216-full-stack-software-engineer) — **BetterHelp** (USA) — _Any_
