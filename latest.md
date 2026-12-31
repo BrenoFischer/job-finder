@@ -1,12 +1,18 @@
-# Job matches - 2026-12-30
+# Job matches - 2026-12-31
 
 **6 new role(s)** since the last run.
 
-## jobicy (6)
+## arbeitnow (1)
 
-- [Software Engineer II, Risk Engineering](https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering) — **Flex** (Anywhere) — _Senior_
-- [Fullstack Python Developer - freelance](https://jobicy.com/jobs/173201-fullstack-python-developer-freelance) — **Lingaro** (Poland) — _Senior_
-- [Software Engineer II, Full stack (Open Banking)](https://jobicy.com/jobs/173141-software-engineer-ii-full-stack-open-banking) — **Affirm** (UK) — _Senior_
-- [Software Engineer, Modeling and Simulation](https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation) — **Kairos Power** (USA) — _Senior_
-- [Frontend Engineer, Ads](https://jobicy.com/jobs/173277-frontend-engineer-ads-2) — **Reddit** (USA) — _Any_
-- [Full Stack Software Engineer](https://jobicy.com/jobs/173216-full-stack-software-engineer) — **BetterHelp** (USA) — _Any_
+- [SPS-Software Engineer Industrieautomation 80-100% (m/w/x)](https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179) — **Autexis AG** (Homeoffice) — _Process · Remote · Mid_
+
+## jobicy (4)
+
+- [Golang Software Engineer, Commercial Systems](https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2) — **Canonical** (EMEA) — _Senior_
+- [Software Engineer](https://jobicy.com/jobs/173648-software-engineer) — **webAI** (USA) — _Any_
+- [Software Engineer, Back-End Focus](https://jobicy.com/jobs/173599-software-engineer-back-end-focus) — **Kin Insurance** (Canada,  USA) — _Any_
+- [Full Stack Engineer](https://jobicy.com/jobs/173536-full-stack-engineer-4) — **Roboflow** (USA) — _Senior_
+
+## remoteok (1)
+
+- [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) — **Neuroscale AI** (Remote) — _dev · design · saas_
