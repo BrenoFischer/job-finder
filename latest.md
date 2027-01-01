@@ -1,18 +1,12 @@
-# Job matches - 2026-12-31
+# Job matches - 2027-01-01
 
-**6 new role(s)** since the last run.
+**3 new role(s)** since the last run.
 
 ## arbeitnow (1)
 
-- [SPS-Software Engineer Industrieautomation 80-100% (m/w/x)](https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179) — **Autexis AG** (Homeoffice) — _Process · Remote · Mid_
+- [KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)](https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040) — **Rockstardevelopers GmbH** (Stuttgart) — _Remote · Software Development · Unbefristeter arbeitsvertrag_
 
-## jobicy (4)
+## jobicy (2)
 
-- [Golang Software Engineer, Commercial Systems](https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2) — **Canonical** (EMEA) — _Senior_
-- [Software Engineer](https://jobicy.com/jobs/173648-software-engineer) — **webAI** (USA) — _Any_
-- [Software Engineer, Back-End Focus](https://jobicy.com/jobs/173599-software-engineer-back-end-focus) — **Kin Insurance** (Canada,  USA) — _Any_
-- [Full Stack Engineer](https://jobicy.com/jobs/173536-full-stack-engineer-4) — **Roboflow** (USA) — _Senior_
-
-## remoteok (1)
-
-- [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) — **Neuroscale AI** (Remote) — _dev · design · saas_
+- [Backend Software Engineer — Secure Mission Systems](https://jobicy.com/jobs/174098-backend-software-engineer-secure-mission-systems-2) — **Rackner** (USA) — _Any_
+- [Software Engineer I](https://jobicy.com/jobs/174012-software-engineer-i) — **Wurl** (USA) — _Any_
